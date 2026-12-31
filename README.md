@@ -1,5 +1,3 @@
-# V1.4 NotenManager - by Sxschx28
+# V1.4.1 NotenManager 
 
 Privates Projekt
-
-- nur LocalStorage
